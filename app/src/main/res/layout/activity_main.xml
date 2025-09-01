@@ -83,7 +83,6 @@
                 app:layout_constraintStart_toEndOf="@id/guidelineHalf"/>
 
 
-
         </androidx.constraintlayout.widget.ConstraintLayout>
     </ScrollView>
 
